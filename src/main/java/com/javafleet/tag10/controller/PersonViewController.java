@@ -32,7 +32,7 @@ public class PersonViewController {
      * GET /persons
      * Zeigt Liste aller Personen
      */
-    @GetMapping(path = "/")
+    @GetMapping({"", "/"}) // /persons UND /persons/ (Spring Boot 3 matcht den Slash nicht mehr automatisch)
     public String listPersons(Model model) {
         log.info("📄 GET /persons - Thymeleaf View");
         model.addAttribute("persons", personService.getAllPersons());

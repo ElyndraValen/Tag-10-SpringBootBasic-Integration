@@ -68,7 +68,7 @@ Spring MVC REST API:
 → http://localhost:8080/api/persons
 
 JAX-RS REST API (Jakarta EE Standard):
-→ http://localhost:8080/api/jaxrs/persons
+→ http://localhost:8080/jakarta/jaxrs/persons
 
 Thymeleaf Web-Interface:
 → http://localhost:8080/persons

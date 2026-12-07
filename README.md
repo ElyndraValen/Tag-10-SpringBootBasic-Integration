@@ -161,19 +161,19 @@ curl -X POST http://localhost:8080/api/persons \
 
 | Method | Endpoint | Beschreibung |
 |--------|----------|--------------|
-| GET | `/api/jaxrs/persons` | Alle Personen (Jakarta EE) |
-| GET | `/api/jaxrs/persons/{id}` | Person per ID (Jakarta EE) |
-| POST | `/api/jaxrs/persons` | Neue Person (Jakarta EE) |
-| PUT | `/api/jaxrs/persons/{id}` | Person aktualisieren |
-| DELETE | `/api/jaxrs/persons/{id}` | Person löschen |
+| GET | `/jakarta/jaxrs/persons` | Alle Personen (Jakarta EE) |
+| GET | `/jakarta/jaxrs/persons/{id}` | Person per ID (Jakarta EE) |
+| POST | `/jakarta/jaxrs/persons` | Neue Person (Jakarta EE) |
+| PUT | `/jakarta/jaxrs/persons/{id}` | Person aktualisieren |
+| DELETE | `/jakarta/jaxrs/persons/{id}` | Person löschen |
 
 **Beispiel (cURL):**
 ```bash
 # Alle Personen abrufen (JAX-RS)
-curl http://localhost:8080/api/jaxrs/persons
+curl http://localhost:8080/jakarta/jaxrs/persons
 
 # Neue Person erstellen (JAX-RS)
-curl -X POST http://localhost:8080/api/jaxrs/persons \
+curl -X POST http://localhost:8080/jakarta/jaxrs/persons \
   -H "Content-Type: application/json" \
   -d '{"firstname":"Anna","lastname":"Schmidt"}'
 ```

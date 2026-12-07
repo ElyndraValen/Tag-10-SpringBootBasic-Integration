@@ -17,7 +17,7 @@ Komplettes Maven-Projekt, das **alle Konzepte** aus Tag 1-9 des Spring Boot Basi
 ### 1. Drei verschiedene API-Styles
 
 - ✅ **Spring MVC REST API** (`/api/persons`) - Tag 1
-- ✅ **JAX-RS REST API** (`/api/jaxrs/persons`) - Tag 9, Jakarta EE Standard
+- ✅ **JAX-RS REST API** (`/jakarta/jaxrs/persons`) - Tag 9, Jakarta EE Standard
 - ✅ **Thymeleaf MVC** (`/persons`) - Tag 3-4, Web-Interface
 
 ### 2. Alle Spring Boot Core-Konzepte

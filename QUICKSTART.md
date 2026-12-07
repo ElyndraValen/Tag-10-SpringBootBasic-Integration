@@ -9,7 +9,7 @@
 ### 1. Projekt starten
 
 ```bash
-cd SpringBootBasic-Tag10
+cd Tag-10-SpringBootBasic-Integration-master   # GitHub-ZIP; nach git clone: Tag-10-SpringBootBasic-Integration
 mvn spring-boot:run
 ```
 
@@ -46,10 +46,10 @@ curl http://localhost:8080/api/persons/1
 
 ```bash
 # Alle Personen abrufen (JAX-RS)
-curl http://localhost:8080/api/jaxrs/persons
+curl http://localhost:8080/jakarta/jaxrs/persons
 
 # Neue Person erstellen (JAX-RS)
-curl -X POST http://localhost:8080/api/jaxrs/persons \
+curl -X POST http://localhost:8080/jakarta/jaxrs/persons \
   -H "Content-Type: application/json" \
   -d '{"firstname":"Anna","lastname":"Schmidt"}'
 ```
@@ -62,7 +62,7 @@ curl -X POST http://localhost:8080/api/jaxrs/persons \
 |-----|--------------|
 | `http://localhost:8080/persons` | Web-Interface (Thymeleaf) |
 | `http://localhost:8080/api/persons` | REST API (Spring MVC) |
-| `http://localhost:8080/api/jaxrs/persons` | REST API (JAX-RS) |
+| `http://localhost:8080/jakarta/jaxrs/persons` | REST API (JAX-RS) |
 
 ---
 
